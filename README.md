@@ -1,5 +1,9 @@
 # pocketchip-console
 
+> **Umgezogen:** Die Oberfläche liegt jetzt samt Historie im Repo
+> [MorastBlitz/pocketchip](https://github.com/MorastBlitz/pocketchip) im Ordner `ui/`.
+> Dieses Repo ist archiviert und wird nicht mehr gepflegt.
+
 Touch- und Tastatur-Oberfläche für den PocketCHIP (CHIP v1.0, 480×272, resistiver Touch)
 im Stil eines Retro-Terminals, grün auf schwarz. Rust + [Slint](https://slint.dev),
 Software-Renderer direkt auf DRM/KMS (kein X11 nötig), libinput für Touch und Tastatur.
